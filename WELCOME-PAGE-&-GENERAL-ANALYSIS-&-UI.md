@@ -1,4 +1,7 @@
 # Alex Kidd in Miracle World 
+
+![foto](https://github.com/CtrlZ-Studios/Project-1/blob/01c35b676e4d274b0f10f609a018e40dfcb74ad8/Alex_Kidd_in_Miracle_World_Logo.png)
+
 Alex Kidd in Miracle World is a 2D platform game. The player must finish levels and overcome obstacles and puzzles in both scrolling and single-screen environments.
 
 
