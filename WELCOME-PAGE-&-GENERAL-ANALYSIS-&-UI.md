@@ -19,5 +19,5 @@ The player must finish levels and overcome obstacles and puzzles in both scrolli
 ](url)
 2. [Desing](https://github.com/CtrlZ-Studios/Project-1/wiki/DESIGN)
 3. UI
-4. Audio
-5. Art
+4. [Audio](https://github.com/CtrlZ-Studios/Project-1/wiki/Audio-&-Art)
+5. [Art](https://github.com/CtrlZ-Studios/Project-1/wiki/Audio-&-Art)
