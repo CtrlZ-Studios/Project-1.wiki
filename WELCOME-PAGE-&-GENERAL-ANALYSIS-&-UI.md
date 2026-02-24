@@ -7,10 +7,10 @@ The player must finish levels and overcome obstacles and puzzles in both scrolli
 ![foto2](https://github.com/CtrlZ-Studios/Project-1/blob/50ff6984059f91b21d946655799c9cf397992a42/Alex-Kidd-in-Miracle-World-game-screenshot.png)
 
 **Students involved**
-* Shaheer Ali
-* Aran Estera
-* Javier Jiménez
-* Camille Lugo
+* Shaheer Ali- (nombre github)
+* Aran Estera-(nombre github)
+* Javier Jiménez - javierjm06 (Welcome page/General Analysis)
+* Camille Lugo-(nombre github)
 
 
 
