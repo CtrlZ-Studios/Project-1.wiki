@@ -18,6 +18,6 @@ The player must finish levels and overcome obstacles and puzzles in both scrolli
 1. [General Analysis
 ](https://github.com/CtrlZ-Studios/Project-1/wiki/GENERAL-ANALYSIS)
 2. [Desing](https://github.com/CtrlZ-Studios/Project-1/wiki/DESIGN)
-3. UI
+3. [UI](https://github.com/CtrlZ-Studios/Project-1/wiki/UI)
 4. [Audio](https://github.com/CtrlZ-Studios/Project-1/wiki/Audio-&-Art)
 5. [Art](https://github.com/CtrlZ-Studios/Project-1/wiki/Audio-&-Art)
