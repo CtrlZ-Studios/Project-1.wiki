@@ -19,5 +19,5 @@ Over time, the franchise has expanded into multiple sequels and reinterpretation
 
 ## CULTURAL IMPACT
 The game is remembered for:
-* it's distintive rpck-paper-scissors boss fights
+* It's distintive rpck-paper-scissors boss fights
 * Establishing one of Sega's earliest mascot characters.
