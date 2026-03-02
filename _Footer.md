@@ -2,13 +2,12 @@
 
 ## Mood Analysis
 
-
-
 The art section of the game focuses on the visual identity and style that defines the overall look and feel of the project. The first step is the **mood analysis**, which examines the atmosphere the art creates and how it communicates the game's theme. In our case, the game follows a **humoristic and colorful style**, inspired by retro 8-bit platformers like Alex Kidd. The visuals are designed to be playful, engaging, and accessible to the player, with exaggerated character expressions and bright, contrasting colors to enhance readability. 
 
 Concept art is an essential part of mood analysis. It includes sketches of main characters, enemies, and environments to demonstrate how the style will translate into the final game. Concept art helps define the personality of characters, the design of interactive objects, and the look of each level. For instance, the main character might feature exaggerated features like large eyes or spiky hair, while enemies have simplified, easily readable shapes. Environmental concepts establish consistent lighting, color palettes, and geometric forms to maintain a coherent and appealing visual language throughout the game.
 
 The goal of mood analysis is to ensure that all visual elements—characters, objects, and backgrounds—work together to create a unified aesthetic that reinforces the intended gameplay experience.
+
 
 ## Sprites
 
@@ -21,6 +20,7 @@ Sprites are the **2D images that represent characters, objects, items, and effec
 
 Maintaining consistent **scale, pixel density, and style** across all sprites is critical to ensure that no element looks out of place within the game world. Following these rules guarantees both visual cohesion and technical compatibility.
 
+
 ## Level Art
 
 Level art includes all tiles and background elements that create the game environment. It provides the **visual structure of each level**, helping guide the player while maintaining immersion and readability.
@@ -30,6 +30,7 @@ Level art includes all tiles and background elements that create the game enviro
 - **Gameplay Clarity:** Hazard tiles, interactive objects, and solid terrain should be visually distinct to prevent player confusion. This ensures that players can quickly identify safe zones, collectible items, and dangerous obstacles.
 
 By preparing a complete and visually consistent tileset, designers provide the foundation for constructing levels that are both visually appealing and functional for gameplay.
+
 
 ## Technical Compliance
 
