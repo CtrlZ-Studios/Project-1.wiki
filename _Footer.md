@@ -1,149 +1,42 @@
-# ART (25%)
+# Art
 
-# 1. Mood Analysis
+## Mood Analysis
 
-The artistic direction of the game follows a humoristic and light-adventure style inspired by classic retro platformers such as Alex Kidd in Miracle World. The overall mood is playful, colorful, and energetic, avoiding dark or realistic aesthetics.
+The art section of the game focuses on the visual identity and style that defines the overall look and feel of the project. The first step is the **mood analysis**, which examines the atmosphere the art creates and how it communicates the game's theme. In our case, the game follows a **humoristic and colorful style**, inspired by retro 8-bit platformers like Alex Kidd. The visuals are designed to be playful, engaging, and accessible to the player, with exaggerated character expressions and bright, contrasting colors to enhance readability. 
 
-The objective of the art direction is to create a nostalgic but visually polished retro world. The style focuses on clarity, exaggeration, and readability to ensure that gameplay elements are immediately recognizable.
+Concept art is an essential part of mood analysis. It includes sketches of main characters, enemies, and environments to demonstrate how the style will translate into the final game. Concept art helps define the personality of characters, the design of interactive objects, and the look of each level. For instance, the main character might feature exaggerated features like large eyes or spiky hair, while enemies have simplified, easily readable shapes. Environmental concepts establish consistent lighting, color palettes, and geometric forms to maintain a coherent and appealing visual language throughout the game.
 
-The visual identity is based on:
+The goal of mood analysis is to ensure that all visual elements—characters, objects, and backgrounds—work together to create a unified aesthetic that reinforces the intended gameplay experience.
 
-- Simplified shapes  
-- Bold silhouettes  
-- Strong color contrast  
-- Expressive character animations  
+## Sprites
 
-Enemies are designed to look funny rather than threatening, reinforcing the light tone of the game.
+Sprites are the **2D images that represent characters, objects, items, and effects in the game**. In this section, all sprite sheets must be prepared according to strict technical requirements. 
 
-## Concept Art Direction
+- **Format:** All sprites must be in PNG format with transparency, allowing for seamless integration with different backgrounds.  
+- **Content:** Every sprite sheet should include all characters, enemies, interactive objects, items, explosions, and effects.  
+- **Animations:** Each sprite must include all frames for its actions. For example, a character sprite sheet should contain frames for idle, walking, running, jumping, attacking, being hit, and victory animations. Enemy sprites should include walking and attacking loops, while effects like explosions or sparkles must have smooth looping animations.  
+- **Organization:** Frames must be logically ordered from left to right and top to bottom so they can be imported directly into the game engine without additional modifications. Sprite sheets should also be organized by category (characters, enemies, items, and effects) for easier reference and management.
 
-### Main Character
+Maintaining consistent **scale, pixel density, and style** across all sprites is critical to ensure that no element looks out of place within the game world. Following these rules guarantees both visual cohesion and technical compatibility.
 
-The main character design emphasizes:
+## Level Art
 
-- Large ears  
-- Spiky hair  
-- High-contrast outfit  
-- Exaggerated facial expressions  
+Level art includes all tiles and background elements that create the game environment. It provides the **visual structure of each level**, helping guide the player while maintaining immersion and readability.
 
-Movement uses squash and stretch principles to enhance personality while maintaining pixel-art consistency.
+- **Tilesets:** All level art should be prepared as PNG tilesets with power-of-two resolutions (e.g., 128x128, 256x256, 512x512). Tiles should include terrain, platforms, hazards, decorative objects, and interactive elements.  
+- **Seamless Design:** Tiles must fit together seamlessly to allow smooth level construction. This includes aligning edges, matching patterns, and ensuring consistent lighting and color.  
+- **Gameplay Clarity:** Hazard tiles, interactive objects, and solid terrain should be visually distinct to prevent player confusion. This ensures that players can quickly identify safe zones, collectible items, and dangerous obstacles.
 
-### Environment
+By preparing a complete and visually consistent tileset, designers provide the foundation for constructing levels that are both visually appealing and functional for gameplay.
 
-The environment art includes stylized elements such as rounded trees, geometric rocks, and vibrant skies. Castle interiors use bold brick patterns and simple shading to preserve the retro aesthetic.
+## Technical Compliance
 
-The emotional goal is to create a friendly and dynamic atmosphere that feels cohesive and visually clean.
+All art assets must follow strict technical rules to guarantee smooth integration with the game engine:
 
-# 2. Sprites
+- **Power-of-Two Resolutions:** All sprites and tilesets must use dimensions such as 128x128, 256x256, 512x512, etc.  
+- **Transparent PNGs:** Ensures sprites can be layered over backgrounds without visual artifacts.  
+- **Grid Alignment:** All sprite frames must be aligned to a fixed grid for correct animation and collision detection.  
+- **Consistent Style and Scale:** All visual elements must maintain the same pixel density and design style to ensure a cohesive look.  
+- **No Anti-Aliasing:** Pixel-perfect visuals are required to preserve the retro aesthetic.
 
-All sprite sheets follow strict technical requirements:
-
-- PNG format only  
-- Transparent background  
-- Power-of-two resolutions only  
-- Grid-aligned frames  
-- Ordered animations left to right, top to bottom  
-
-Allowed resolutions:
-
-- 64x64  
-- 128x128  
-- 256x256  
-- 512x512  
-
-Non power-of-two sizes are not permitted.
-
-## Main Character Sprite Sheet
-
-File: alex_character_spritesheet.png  
-Resolution: 512x512  
-
-Each frame maintains consistent dimensions (64x64 pixels) and shares the same baseline alignment.
-
-Included animations:
-
-- Idle  
-- Walk cycle  
-- Run cycle  
-- Jump  
-- Attack  
-- Hit reaction  
-- Victory animation  
-
-All frames are sequentially organized for direct engine implementation.
-
-## Enemy Sprite Sheet
-
-File: enemy_spritesheet.png  
-Resolution: 256x256  
-
-Each enemy contains a complete animation loop (walk, hover, or attack). Scale and pixel density remain consistent across all enemies.
-
-## Effects and Items
-
-Effects Sprite Sheet:
-
-- Explosion animation  
-- Dust impact  
-- Hit spark  
-- Collectible sparkle  
-- Resolution: 256x256  
-
-Items Sprite Sheet:
-
-- Coins  
-- Power-ups  
-- Extra life  
-- Keys  
-- Collectibles  
-- Resolution: 256x256  
-
-All assets are centered within their grid cells and follow consistent lighting direction.
-
-# 3. Level Art
-
-## Tileset Specifications
-
-File: level_tileset.png  
-Resolution: 512x512  
-Tile size: 32x32  
-Grid layout: 16x16  
-
-The tileset is ready for implementation in a tile-based level editor.
-
-Included tile categories:
-
-Terrain:
-
-- Grass top  
-- Dirt layers  
-- Slopes  
-- Platform variations  
-
-Environment Props:
-
-- Trees  
-- Rocks  
-- Decorative elements  
-
-Hazards:
-
-- Spikes  
-- Lava  
-- Water  
-- Breakable blocks  
-
-All tiles are seamless and properly aligned. Solid terrain and hazards are clearly distinguishable to ensure gameplay readability.
-
-# 4. Technical Compliance
-
-All art assets strictly comply with:
-
-- PNG format  
-- Transparent backgrounds where required  
-- Power-of-two resolutions  
-- Grid-aligned sprite frames  
-- Consistent pixel density  
-- No anti-aliasing or blurred scaling  
-
-This guarantees pixel-perfect rendering and compatibility with retro-style pipelines.
+By adhering to these requirements, the game will have a **professional and cohesive art style** that is easy to implement in a game engine, visually appealing, and faithful to the retro inspiration.
