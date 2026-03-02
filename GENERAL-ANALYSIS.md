@@ -9,4 +9,6 @@ There are some similar videogames that are inspired to create this videogame:
 
 ## HISTORY OF THE GAME
 
-The History...
+* Original Developer / Publisher: SEGA
+* First Realease: November 1, 1986
+* Platform: Sega Master System
