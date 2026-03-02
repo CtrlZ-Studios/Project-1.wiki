@@ -8,7 +8,7 @@ The player must finish levels and overcome obstacles and puzzles in both scrolli
 
 **Students involved**
 * Shaheer Ali - Shaheer-A-W (Desing)
-* Aran Estera-(nombre github) (Art)
+* Aran Estera-(Aran-Estera-Puig) (Art)
 * Javier Jiménez - javierjm06 (Welcome page/General Analysis)
 * Camille Lugo-(nombre github) (UI/Audio)
 
@@ -19,4 +19,4 @@ The player must finish levels and overcome obstacles and puzzles in both scrolli
 2. [Desing](https://github.com/CtrlZ-Studios/Project-1/wiki/DESIGN)
 3. [UI](https://github.com/CtrlZ-Studios/Project-1/wiki/UI)
 4. [Audio](https://github.com/CtrlZ-Studios/Project-1/wiki/Audio-&-Art)
-5. [Art](https://github.com/CtrlZ-Studios/Project-1/wiki/Audio-&-Art)
+5. [Art](https://github.com/CtrlZ-Studios/Project-1/wiki/Art)
