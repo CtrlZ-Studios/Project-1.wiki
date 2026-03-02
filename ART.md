@@ -1,4 +1,4 @@
-# ART (25%)
+# ART
 
 # 1. Mood Analysis
 
