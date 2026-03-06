@@ -8,7 +8,7 @@ The player must finish levels and overcome obstacles and puzzles in both scrolli
 
 **Students involved**
 * Shaheer Ali - Shaheer-A-W (Desing)
-* Aran Estera-(Aran-Estera-Puig) (Art)
+* Aran Estera - Aran-Estera-Puig (Art)
 * Javier Jiménez - javierjm06 (Welcome page/General Analysis)
 * Camille Lugo-(nombre github) (UI/Audio)
 
