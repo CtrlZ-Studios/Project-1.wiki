@@ -2,8 +2,9 @@
 
 ![foto](https://github.com/CtrlZ-Studios/Project-1/blob/01c35b676e4d274b0f10f609a018e40dfcb74ad8/Alex_Kidd_in_Miracle_World_Logo.png)
 
-The player must finish levels and overcome obstacles and puzzles in both scrolling and single-screen environments.
+__****Alex Kidd in Miracle World****__ is a classic side-scrolling platform game released by Sega in 1986 for the Sega Master System.
 
+Where the player controls Alex Kidd, a young martial artist on a mission to save the kingdom of Radaxian. Throught the game, players must explore different levels, defeat enemies using punches, and overcome obstacles using special items. One o
 ![foto2](https://github.com/CtrlZ-Studios/Project-1/blob/50ff6984059f91b21d946655799c9cf397992a42/Alex-Kidd-in-Miracle-World-game-screenshot.png)
 
 **Students involved**
