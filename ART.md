@@ -34,7 +34,7 @@ The environment art includes stylized elements such as rounded trees, geometric 
 
 The emotional goal is to create a friendly and dynamic atmosphere that feels cohesive and visually clean.
 
-#
+
 # 2. Sprites
 
 All sprite sheets follow strict technical requirements:
