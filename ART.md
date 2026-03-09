@@ -1,5 +1,3 @@
-# ART
-
 # 1. Mood Analysis
 
 The artistic direction of the game follows a humoristic and light-adventure style inspired by classic retro platformers such as Alex Kidd in Miracle World. The overall mood is playful, colorful, and energetic, avoiding dark or realistic aesthetics.
