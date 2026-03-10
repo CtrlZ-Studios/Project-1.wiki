@@ -11,7 +11,7 @@ There are some similar videogames that are inspired to create this videogame:
 ![Super Mario Bros](https://github.com/CtrlZ-Studios/Project-1/blob/main/SI_3DSVC_SuperMarioBros_image1280w.jpg)
 
 
-* Wonder Boy, released in 1986 by Escape and published by Sega. The game follows a young hero who runs through different stages filled with enemies and dangers while collecting items like fruits to survive during the adventure.
+* [Wonder Boy](https://es.wikipedia.org/wiki/Wonder_Boy), released in 1986 by [Westone Bit Entertainment] https://en.wikipedia.org/wiki/Westone_Bit_Entertainment) and published by Sega. The game follows a young hero who runs through different stages filled with enemies and dangers while collecting items like fruits to survive during the adventure.
 
 ![Wonder Boy](https://github.com/CtrlZ-Studios/Project-1/blob/main/el-chico-maravilla-en-game-gear.png)
 
@@ -19,9 +19,9 @@ There are some similar videogames that are inspired to create this videogame:
 ## HISTORY OF THE GAME
 ![sega](https://github.com/CtrlZ-Studios/Project-1/blob/main/SEGA_logo.svg.png)
 
-* **Original Developer / Publisher**: Sega
+* **Original Developer / Publisher**: [Sega](https://en.wikipedia.org/wiki/Sega)
 * **First Realease**: November 1, 1986
-* **Platform**: Sega Master System
+* **Platform**: [Sega Master System](https://en.wikipedia.org/wiki/Master_System)
 
 ![Sega Master System](https://github.com/CtrlZ-Studios/Project-1/blob/main/Sega-Master-System-Set.png)
 
