@@ -13,7 +13,7 @@ Where the player controls Alex Kidd, a young martial artist on a mission to save
 * Shaheer Ali - Shaheer-A-W (Desing)
 * Aran Estera - Aran-Estera-Puig (Art)
 * Javier Jiménez - javierjm06 (Welcome page/General Analysis)
-* Camille Lugo-(nombre github) (UI/Audio)
+* Camille Lugo- camilleI1 (UI/Audio)
 
 
 
