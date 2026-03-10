@@ -20,6 +20,8 @@ There are some similar videogames that are inspired to create this videogame:
 * **First Realease**: November 1, 1986
 * **Platform**: Sega Master System
 
+![Sega Master System](https://github.com/CtrlZ-Studios/Project-1/blob/main/Sega-Master-System-Set.png)
+
 The game was created as a key title to promote Sega's home console and introduce a mascot character before Sonic existed. It became one of most recongnizable early console platformers outside Nintendo's ecosystem.
 
 Over time, the franchise has expanded into multiple sequels and reinterpretations across Sega systems.
