@@ -14,8 +14,9 @@ There are some similar videogames that are inspired to create this videogame:
 ![Wonder Boy](https://github.com/CtrlZ-Studios/Project-1/blob/main/el-chico-maravilla-en-game-gear.png)
 
 ## HISTORY OF THE GAME
+![sega](https://github.com/CtrlZ-Studios/Project-1/blob/main/SEGA_logo.svg.png)
 
-* **Original Developer / Publisher**: SEGA
+* **Original Developer / Publisher**: Sega
 * **First Realease**: November 1, 1986
 * **Platform**: Sega Master System
 
