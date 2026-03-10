@@ -11,6 +11,8 @@ There are some similar videogames that are inspired to create this videogame:
 
 * Wonder Boy, released in 1986 by Escape and published by Sega. The game follows a young hero who runs through different stages filled with enemies and dangers while collecting items like fruits to survive during the adventure.
 
+![Wonder Boy](https://github.com/CtrlZ-Studios/Project-1/blob/main/el-chico-maravilla-en-game-gear.png)
+
 ## HISTORY OF THE GAME
 
 * **Original Developer / Publisher**: SEGA
