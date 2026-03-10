@@ -1,5 +1,3 @@
-# UI Section
-
 ## 1. Menu Workflow
 
 The UI flow in Alex Kidd in Miracle World is minimal by design, which was common for Sega Master System titles from 1986.
