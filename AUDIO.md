@@ -1,5 +1,3 @@
-# Audio Section
-
 ## 1. Music
 
 All music tracks are compositions by Tokuhiko Uwabo, originally produced for the Sega Master System (1986).
