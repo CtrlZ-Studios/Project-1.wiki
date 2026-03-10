@@ -7,6 +7,7 @@ The gameplay combines traditional platform mechanics such as jumping, punching e
 There are some similar videogames that are inspired to create this videogame:
 
 * Super Mario Bros, created by Nintendo in 1985 for the Nintendo Entertainment System (NES). In this game, the player controls Mario, a plumber who travels through several worlds to rescue Princess Peach from the villain Bowser. Players must jump over obstacles, defeat enemies, and collect power-ups that give Mario special abilities.
+![Super Mario Bros](https://github.com/CtrlZ-Studios/Project-1/blob/main/SI_3DSVC_SuperMarioBros_image1280w.jpg)
 
 * Wonder Boy, released in 1986 by Escape and published by Sega. The game follows a young hero who runs through different stages filled with enemies and dangers while collecting items like fruits to survive during the adventure.
 
