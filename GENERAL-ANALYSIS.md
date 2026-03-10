@@ -6,7 +6,7 @@ The gameplay combines traditional platform mechanics such as jumping, punching e
 ## SIMILAR GAMES
 There are some similar videogames that are inspired to create this videogame:
 
-* [Super Mario Bros.](https://en.wikipedia.org/wiki/Super_Mario_Bros.), created by Nintendo in 1985 for the Nintendo Entertainment System (NES). In this game, the player controls Mario, a plumber who travels through several worlds to rescue Princess Peach from the villain Bowser. Players must jump over obstacles, defeat enemies, and collect power-ups that give Mario special abilities.
+* [Super Mario Bros.](https://en.wikipedia.org/wiki/Super_Mario_Bros.), created by [Nintendo](https://en.wikipedia.org/wiki/Nintendo) in 1985 for the Nintendo Entertainment System (NES). In this game, the player controls Mario, a plumber who travels through several worlds to rescue Princess Peach from the villain Bowser. Players must jump over obstacles, defeat enemies, and collect power-ups that give Mario special abilities.
 
 ![Super Mario Bros](https://github.com/CtrlZ-Studios/Project-1/blob/main/SI_3DSVC_SuperMarioBros_image1280w.jpg)
 
